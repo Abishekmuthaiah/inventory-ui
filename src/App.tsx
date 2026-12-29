@@ -1,4 +1,4 @@
-import ProductCard from './components/ProductCard'
+import ProductList from './components/ProductList'
 import type { Product } from './types/product'
 import './App.css'
 
@@ -28,15 +28,11 @@ const App = () => {
     <div className="app">
       <header className="app-header">
         <h1>Inventory UI</h1>
-        <p>Day 11 — React + TypeScript Product Card</p>
+        <p>Day 11 — React + TypeScript Product List</p>
       </header>
 
       <main className="app-main">
-        <section className="product-grid" aria-label="Product inventory">
-          {SAMPLE_PRODUCTS.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </section>
+        <ProductList products={SAMPLE_PRODUCTS} />
       </main>
     </div>
   )
